@@ -106,9 +106,9 @@ J'interviens sur des environnements **SAP S/4HANA et ECC6**, avec des technologi
 ---
 ### Certifications
 
-- S4D401 – Intermediate ABAP Programming (juin 2025).
-- S4D400 – Basic ABAP Programming (mars 2025).
-- MOOC SecNumacadémie – ANSSI (avril 2023).
-- PSC1 – Premiers secours (mars 2021).
+- S4D401 – Intermediate ABAP Programming (juin 2025)
+- S4D400 – Basic ABAP Programming (mars 2025)
+- MOOC SecNumacadémie – ANSSI (avril 2023)
+- PSC1 – Premiers secours (mars 2021)
 
 ---
